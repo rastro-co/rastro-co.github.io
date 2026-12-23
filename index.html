@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rastro: ¿de quién es esta marca?</title>
+<link rel="icon" href="icono.png">
+<style>
+:root{color-scheme:light dark}
+body{font:16px/1.5 system-ui,sans-serif;max-width:640px;margin:auto;padding:16px}
+input,select{font:inherit;width:100%;box-sizing:border-box;padding:10px;margin-bottom:8px}
+details{border-bottom:1px solid #8884;padding:8px 0}
+summary{display:flex;gap:12px;align-items:center;cursor:pointer}
+.logo{flex:none;width:44px;height:44px;border-radius:8px;background:#fff;color:#333;object-fit:contain;display:grid;place-items:center;font-weight:bold}
+.cadena{font-weight:bold;text-align:center;padding:10px;margin:8px 0;background:#8882;border-radius:8px}
+small{display:block;opacity:.8}
+.apoyar{display:inline-block;margin:0 8px 8px 0;padding:10px 16px;border-radius:8px;background:#ffc145;color:#161a4d;font-weight:bold;text-decoration:none}
+</style>
+<h1>Rastro</h1>
+<p>Marcas ligadas al gobierno actual y a la campaña presidencial de Abelardo de la Espriella.</p>
+<p><a class="apoyar" href="rastro.apk" download>Descargar para Android</a> <a class="apoyar" href="https://vaki.co/vaki/apoya-rastro" target="_blank" rel="noopener">♡ Apoyar en Vaki</a>
+<small>La app es un APK fuera de Google Play: Android te pedirá permiso para instalarla. Los aportes en Vaki son por ahora solo con tarjeta.</small></p>
+<input id="q" type="search" placeholder="Buscar marca o grupo" aria-label="Buscar marca o grupo">
+<select id="t" aria-label="Tipo de vínculo"><option value="">Todos los vínculos</option></select>
+<div id="lista"></div>
+<h2>Cómo leer esto</h2>
+<p>La lista es parcial (datos revisados el <span id="corte"></span>). Las empresas no pueden donar a campañas presidenciales en Colombia (sentencia C-1153 de 2005). Un préstamo bancario es un negocio comercial y no prueba apoyo político. "Indirecto" significa que la marca comparte dueño con quien tiene el vínculo.</p>
+<p>Sitio independiente, sin afiliación con el gobierno, el CNE ni las marcas mencionadas. Los logos pertenecen a sus dueños y se usan para identificarlas.</p>
+<h2>Correcciones</h2>
+<p>¿Un dato está mal o falta una fuente? <a href="https://github.com/rastro-co/rastro-co.github.io/issues" target="_blank" rel="noopener">Pide una corrección</a> (necesitas cuenta de GitHub).</p>
+<p><small>Huella SHA-256 del APK: <code style="word-break:break-all">5a539476bf7198c2fce1a65cf3dbe2f569ebe2f7058bac7e7461350cd66bde85</code></small></p>
+<script src="app.js"></script>
+</html>

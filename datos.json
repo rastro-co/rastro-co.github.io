@@ -1,0 +1,576 @@
+{
+ "corte": "2026-12-23",
+ "registros": [
+  {
+   "nombre": "Presto",
+   "grupo": "Grupo Nutresa (Gilinski)",
+   "marcas": [],
+   "vinculos": [
+    {
+     "tipo": "promocion",
+     "directo": true,
+     "detalle": "El presidente la promocionó en X el 20 de diciembre de 2026 e invitó a comprar sus productos; dice que convocó al sector privado para salvarla de la quiebra. Un exministro lo denunció ante la SIC. La denuncia está sin resolver.",
+     "fuentes": [
+      {
+       "t": "Portafolio: publicación presidencial sobre Presto",
+       "u": "https://www.portafolio.co/negocios/empresas/exministro-sanguino-denuncio-al-presidente-de-la-espriella-ante-la-sic-por-publicacion-con-productos-de-presto-508919"
+      },
+      {
+       "t": "La FM: Nutresa compra Presto",
+       "u": "https://www.lafm.com.co/politica/presto-liquidacion-judicial-nutresa-firma-contrato-de-compra-700-empleos-414997"
+      }
+     ]
+    },
+    {
+     "tipo": "credito",
+     "directo": false,
+     "detalle": "El Banco GNB Sudameris, de la familia Gilinski, le prestó $17.500 millones a la campaña en segunda vuelta. Es un crédito, no una donación. La familia Gilinski también controla Grupo Nutresa. La compra de Presto (octubre de 2026) es posterior a la campaña.",
+     "fuentes": [
+      {
+       "t": "Transparencia por Colombia: cuarto informe (18 jun 2026)",
+       "u": "https://transparenciacolombia.org.co/wp-content/uploads/2026/06/CUARTO-INFORME-DE-FINANCIACION-DE-LAS-CAMPANAS-A-LA-PRESIDENCIALES-2026-1-1.pdf"
+      },
+      {
+       "t": "La FM: Nutresa compra Presto",
+       "u": "https://www.lafm.com.co/politica/presto-liquidacion-judicial-nutresa-firma-contrato-de-compra-700-empleos-414997"
+      },
+      {
+       "t": "Forbes Colombia: el banco de Jaime Gilinski",
+       "u": "https://forbes.co/economia-y-finanzas/el-banco-y-la-corporacion-financiera-de-jaime-gilinski-sorprenden-con-utilidades-destacadas-en-2025"
+      },
+      {
+       "t": "Portafolio: Gilinski consolida el control de Nutresa (oct 2026)",
+       "u": "https://www.portafolio.co/negocios/empresas/gilinski-consolida-el-control-de-nutresa-con-acuerdo-entre-sociedades-que-reunen-el-76-71-de-las-acciones-504492"
+      }
+     ]
+    }
+   ],
+   "duenos": [
+    "Grupo Nutresa",
+    "Familia Gilinski"
+   ]
+  },
+  {
+   "nombre": "Grupo Nutresa",
+   "grupo": "Gilinski",
+   "marcas": [
+    "Zenú",
+    "Ranchera",
+    "Rica",
+    "Pietrán",
+    "Cunit",
+    "Noel",
+    "Saltín Noel",
+    "Ducales",
+    "Festival",
+    "Tosh",
+    "Jet",
+    "Jumbo",
+    "Chocolate Corona",
+    "Chocolisto",
+    "Colcafé",
+    "Sello Rojo",
+    "Doria",
+    "Crem Helado",
+    "El Corral",
+    "Papa John's Colombia",
+    "Leños & Carbón",
+    "Mimo's",
+    "Yupi"
+   ],
+   "vinculos": [
+    {
+     "tipo": "credito",
+     "directo": false,
+     "detalle": "El Banco GNB Sudameris, de la familia Gilinski, le prestó $17.500 millones a la campaña en segunda vuelta. Es un crédito, no una donación. La familia Gilinski también controla Grupo Nutresa.",
+     "fuentes": [
+      {
+       "t": "Transparencia por Colombia: cuarto informe (18 jun 2026)",
+       "u": "https://transparenciacolombia.org.co/wp-content/uploads/2026/06/CUARTO-INFORME-DE-FINANCIACION-DE-LAS-CAMPANAS-A-LA-PRESIDENCIALES-2026-1-1.pdf"
+      },
+      {
+       "t": "La República: marcas de Nutresa",
+       "u": "https://www.larepublica.co/empresas/gilinski-se-quedo-con-mas-de-60-marcas-de-grupo-nutresa-3800007"
+      },
+      {
+       "t": "La República: empaques de Nutresa",
+       "u": "https://www.larepublica.co/empresas/nutresa-cambio-30-millones-de-empaques-de-17-de-sus-productos-representativos-4379566"
+      },
+      {
+       "t": "La FM: Nutresa compra Presto",
+       "u": "https://www.lafm.com.co/politica/presto-liquidacion-judicial-nutresa-firma-contrato-de-compra-700-empleos-414997"
+      },
+      {
+       "t": "Forbes Colombia: el banco de Jaime Gilinski",
+       "u": "https://forbes.co/economia-y-finanzas/el-banco-y-la-corporacion-financiera-de-jaime-gilinski-sorprenden-con-utilidades-destacadas-en-2025"
+      },
+      {
+       "t": "Portafolio: Gilinski consolida el control de Nutresa (oct 2026)",
+       "u": "https://www.portafolio.co/negocios/empresas/gilinski-consolida-el-control-de-nutresa-con-acuerdo-entre-sociedades-que-reunen-el-76-71-de-las-acciones-504492"
+      }
+     ]
+    }
+   ],
+   "duenos": [
+    "Familia Gilinski"
+   ]
+  },
+  {
+   "nombre": "Banco GNB Sudameris",
+   "grupo": "Gilinski",
+   "marcas": [],
+   "vinculos": [
+    {
+     "tipo": "credito",
+     "directo": true,
+     "detalle": "Prestó $17.500 millones a la campaña en segunda vuelta. Es un crédito, no una donación.",
+     "fuentes": [
+      {
+       "t": "Transparencia por Colombia: cuarto informe (18 jun 2026)",
+       "u": "https://transparenciacolombia.org.co/wp-content/uploads/2026/06/CUARTO-INFORME-DE-FINANCIACION-DE-LAS-CAMPANAS-A-LA-PRESIDENCIALES-2026-1-1.pdf"
+      },
+      {
+       "t": "Forbes Colombia: el banco de Jaime Gilinski",
+       "u": "https://forbes.co/economia-y-finanzas/el-banco-y-la-corporacion-financiera-de-jaime-gilinski-sorprenden-con-utilidades-destacadas-en-2025"
+      }
+     ]
+    }
+   ],
+   "duenos": [
+    "Familia Gilinski"
+   ]
+  },
+  {
+   "nombre": "Banco de Bogotá",
+   "grupo": "Grupo Aval (Sarmiento)",
+   "marcas": [],
+   "vinculos": [
+    {
+     "tipo": "credito",
+     "directo": true,
+     "detalle": "Prestó $15.000 millones a la campaña en primera vuelta (reporte de mayo). Es un crédito, no una donación.",
+     "fuentes": [
+      {
+       "t": "El Universal: reporte de gastos (13 may 2026)",
+       "u": "https://www.eluniversal.com.co/politica/2026/05/13/este-es-el-reporte-de-los-gastos-de-los-candidatos-presidenciales-en-colombia/"
+      },
+      {
+       "t": "El Espectador: cuentas de primera vuelta",
+       "u": "https://www.elespectador.com/investigacion/abelardo-de-la-espriella-e-ivan-cepeda-estas-son-las-cuentas-de-sus-campanas-en-primera-vuelta/"
+      },
+      {
+       "t": "La República: relevo en Grupo Aval",
+       "u": "https://www.larepublica.co/finanzas/luis-carlos-sarmiento-angulo-se-retira-del-grupo-aval-y-nombra-a-su-hijo-como-sucesor-3825473"
+      }
+     ]
+    }
+   ],
+   "duenos": [
+    "Grupo Aval",
+    "Familia Sarmiento"
+   ]
+  },
+  {
+   "nombre": "Otras entidades de Grupo Aval",
+   "grupo": "Grupo Aval (Sarmiento)",
+   "marcas": [
+    "Banco de Occidente",
+    "Banco Popular",
+    "AV Villas",
+    "Porvenir",
+    "Corficolombiana",
+    "dale!"
+   ],
+   "vinculos": [
+    {
+     "tipo": "credito",
+     "directo": false,
+     "detalle": "Comparten grupo con Banco de Bogotá, que le prestó a la campaña. No hay reporte de que ellas hayan prestado.",
+     "fuentes": [
+      {
+       "t": "El Universal: reporte de gastos (13 may 2026)",
+       "u": "https://www.eluniversal.com.co/politica/2026/05/13/este-es-el-reporte-de-los-gastos-de-los-candidatos-presidenciales-en-colombia/"
+      },
+      {
+       "t": "La República: relevo en Grupo Aval",
+       "u": "https://www.larepublica.co/finanzas/luis-carlos-sarmiento-angulo-se-retira-del-grupo-aval-y-nombra-a-su-hijo-como-sucesor-3825473"
+      },
+      {
+       "t": "Portafolio: entidades de Grupo Aval",
+       "u": "https://www.portafolio.co/economia/finanzas/grupo-aval-presenta-su-proposito-de-marca-progreso-consciente-585053"
+      }
+     ]
+    }
+   ],
+   "duenos": [
+    "Grupo Aval",
+    "Familia Sarmiento"
+   ],
+   "contenedor": true
+  },
+  {
+   "nombre": "Bancolombia",
+   "grupo": "Grupo Cibest",
+   "marcas": [
+    "Nequi"
+   ],
+   "vinculos": [
+    {
+     "tipo": "credito",
+     "directo": true,
+     "detalle": "Bancolombia prestó $12.000 millones en primera vuelta (reporte de mayo). Es un crédito, no una donación. También le prestó a otra candidatura (Paloma Valencia). Nequi es del mismo grupo.",
+     "fuentes": [
+      {
+       "t": "El Universal: reporte de gastos (13 may 2026)",
+       "u": "https://www.eluniversal.com.co/politica/2026/05/13/este-es-el-reporte-de-los-gastos-de-los-candidatos-presidenciales-en-colombia/"
+      },
+      {
+       "t": "El Espectador: Nequi, compañía independiente de Cibest",
+       "u": "https://www.elespectador.com/economia/empresas/nequi-sera-compania-de-financiamiento-independiente-desde-septiembre/"
+      }
+     ]
+    }
+   ],
+   "duenos": [
+    "Grupo Cibest"
+   ]
+  },
+  {
+   "nombre": "BBVA Colombia",
+   "grupo": "BBVA",
+   "marcas": [],
+   "vinculos": [
+    {
+     "tipo": "credito",
+     "directo": true,
+     "detalle": "Prestó $5.000 millones en primera vuelta (reporte de mayo). Es un crédito, no una donación.",
+     "fuentes": [
+      {
+       "t": "El Universal: reporte de gastos (13 may 2026)",
+       "u": "https://www.eluniversal.com.co/politica/2026/05/13/este-es-el-reporte-de-los-gastos-de-los-candidatos-presidenciales-en-colombia/"
+      },
+      {
+       "t": "El Espectador: cuentas de primera vuelta",
+       "u": "https://www.elespectador.com/investigacion/abelardo-de-la-espriella-e-ivan-cepeda-estas-son-las-cuentas-de-sus-campanas-en-primera-vuelta/"
+      }
+     ]
+    }
+   ],
+   "duenos": [
+    "Grupo BBVA (España)"
+   ]
+  },
+  {
+   "nombre": "Ron Defensor",
+   "grupo": "Presidente (Dominio De la Espriella)",
+   "marcas": [],
+   "vinculos": [
+    {
+     "tipo": "propia",
+     "directo": true,
+     "detalle": "Marca de ron del presidente.",
+     "fuentes": [
+      {
+       "t": "La Silla Vacía: universo empresarial De la Espriella",
+       "u": "https://www.lasillavacia.com/silla-nacional/el-universo-empresarial-de-la-espriella-socios-cuestionados-saldos-en-rojo-y-bienes-raices/"
+      },
+      {
+       "t": "Bloomberg Línea: negocios y empresas",
+       "u": "https://www.bloomberglinea.com/estilo-de-vida/de-los-vinos-a-la-musica-los-negocios-y-empresas-de-de-la-espriella-el-nuevo-presidente-de-colombia/"
+      }
+     ]
+    }
+   ],
+   "duenos": [
+    "Dominio De la Espriella",
+    "Abelardo de la Espriella (presidente)"
+   ]
+  },
+  {
+   "nombre": "Vino Fratellone",
+   "grupo": "Presidente (Dominio De la Espriella)",
+   "marcas": [],
+   "vinculos": [
+    {
+     "tipo": "propia",
+     "directo": true,
+     "detalle": "Marca de vino del presidente.",
+     "fuentes": [
+      {
+       "t": "La Silla Vacía: universo empresarial De la Espriella",
+       "u": "https://www.lasillavacia.com/silla-nacional/el-universo-empresarial-de-la-espriella-socios-cuestionados-saldos-en-rojo-y-bienes-raices/"
+      },
+      {
+       "t": "Bloomberg Línea: negocios y empresas",
+       "u": "https://www.bloomberglinea.com/estilo-de-vida/de-los-vinos-a-la-musica-los-negocios-y-empresas-de-de-la-espriella-el-nuevo-presidente-de-colombia/"
+      }
+     ]
+    }
+   ],
+   "duenos": [
+    "Dominio De la Espriella",
+    "Abelardo de la Espriella (presidente)"
+   ]
+  },
+  {
+   "nombre": "De la Espriella Style",
+   "grupo": "Presidente",
+   "marcas": [
+    "Siempre Avanti"
+   ],
+   "vinculos": [
+    {
+     "tipo": "propia",
+     "directo": true,
+     "detalle": "Ropa, alimentos y bebidas.",
+     "fuentes": [
+      {
+       "t": "La Silla Vacía: universo empresarial De la Espriella",
+       "u": "https://www.lasillavacia.com/silla-nacional/el-universo-empresarial-de-la-espriella-socios-cuestionados-saldos-en-rojo-y-bienes-raices/"
+      },
+      {
+       "t": "Bloomberg Línea: negocios y empresas",
+       "u": "https://www.bloomberglinea.com/estilo-de-vida/de-los-vinos-a-la-musica-los-negocios-y-empresas-de-de-la-espriella-el-nuevo-presidente-de-colombia/"
+      }
+     ]
+    }
+   ],
+   "duenos": [
+    "Abelardo de la Espriella (presidente)"
+   ]
+  },
+  {
+   "nombre": "De la Espriella Lawyers",
+   "grupo": "Presidente",
+   "marcas": [],
+   "vinculos": [
+    {
+     "tipo": "propia",
+     "directo": true,
+     "detalle": "Firma de abogados fundada en 2004.",
+     "fuentes": [
+      {
+       "t": "La Silla Vacía: universo empresarial De la Espriella",
+       "u": "https://www.lasillavacia.com/silla-nacional/el-universo-empresarial-de-la-espriella-socios-cuestionados-saldos-en-rojo-y-bienes-raices/"
+      }
+     ]
+    }
+   ],
+   "duenos": [
+    "Abelardo de la Espriella (presidente)"
+   ]
+  },
+  {
+   "nombre": "Cosenza",
+   "grupo": "Presidente y familia",
+   "marcas": [],
+   "vinculos": [
+    {
+     "tipo": "propia",
+     "directo": true,
+     "detalle": "Bienes de la familia y ganadería.",
+     "fuentes": [
+      {
+       "t": "La Silla Vacía: universo empresarial De la Espriella",
+       "u": "https://www.lasillavacia.com/silla-nacional/el-universo-empresarial-de-la-espriella-socios-cuestionados-saldos-en-rojo-y-bienes-raices/"
+      },
+      {
+       "t": "Bloomberg Línea: negocios y empresas",
+       "u": "https://www.bloomberglinea.com/estilo-de-vida/de-los-vinos-a-la-musica-los-negocios-y-empresas-de-de-la-espriella-el-nuevo-presidente-de-colombia/"
+      }
+     ]
+    }
+   ],
+   "duenos": [
+    "Abelardo de la Espriella y familia"
+   ]
+  },
+  {
+   "nombre": "Mediterráneo Corp",
+   "grupo": "Presidente",
+   "marcas": [],
+   "vinculos": [
+    {
+     "tipo": "propia",
+     "directo": true,
+     "detalle": "Proyectos inmobiliarios.",
+     "fuentes": [
+      {
+       "t": "Bloomberg Línea: negocios y empresas",
+       "u": "https://www.bloomberglinea.com/estilo-de-vida/de-los-vinos-a-la-musica-los-negocios-y-empresas-de-de-la-espriella-el-nuevo-presidente-de-colombia/"
+      },
+      {
+       "t": "La Silla Vacía: gerente y cuñada prestaron",
+       "u": "https://www.lasillavacia.com/en-vivo/abelardo-tambien-financio-su-campana-con-plata-de-su-gerente-y-su-cunada/"
+      }
+     ]
+    }
+   ],
+   "duenos": [
+    "Abelardo de la Espriella (presidente)"
+   ]
+  },
+  {
+   "nombre": "Mario Hernández",
+   "grupo": "Mario Hernández",
+   "marcas": [],
+   "vinculos": [
+    {
+     "tipo": "apoyo",
+     "directo": true,
+     "detalle": "Su fundador expresó públicamente apoyo a la fórmula antes de la segunda vuelta. En las fuentes consultadas no aparece un aporte de dinero.",
+     "fuentes": [
+      {
+       "t": "Infobae: apoyos empresariales (6 jun 2026)",
+       "u": "https://www.infobae.com/colombia/2026/06/06/importante-bloque-empresarial-se-unio-a-la-campana-de-abelardo-de-la-espriella-desarmando-a-cepeda-por-la-libertad-y-el-orden/"
+      }
+     ]
+    }
+   ],
+   "duenos": []
+  },
+  {
+   "nombre": "Fenalco (gremio)",
+   "grupo": "Fenalco",
+   "marcas": [],
+   "vinculos": [
+    {
+     "tipo": "apoyo",
+     "directo": true,
+     "detalle": "Su presidente anunció apoyo del gremio en segunda vuelta. No implica que cada comercio afiliado apoye.",
+     "fuentes": [
+      {
+       "t": "Infobae: apoyos empresariales (6 jun 2026)",
+       "u": "https://www.infobae.com/colombia/2026/06/06/importante-bloque-empresarial-se-unio-a-la-campana-de-abelardo-de-la-espriella-desarmando-a-cepeda-por-la-libertad-y-el-orden/"
+      }
+     ]
+    }
+   ],
+   "duenos": []
+  },
+  {
+   "nombre": "Grupo Salinas (México)",
+   "grupo": "Ricardo Salinas Pliego",
+   "marcas": [],
+   "vinculos": [
+    {
+     "tipo": "apoyo",
+     "directo": true,
+     "detalle": "Salinas expresó apoyo público en X. En las fuentes consultadas no aparece un aporte de dinero.",
+     "fuentes": [
+      {
+       "t": "El Heraldo: apoyo de Ricardo Salinas",
+       "u": "https://www.elheraldo.co/politica/2026/06/05/empresario-mexicano-ricardo-salinas-expresa-su-apoyo-a-de-la-espriella-en-la-segunda-vuelta-presidencial/"
+      }
+     ]
+    }
+   ],
+   "duenos": [
+    "Ricardo Salinas Pliego"
+   ]
+  },
+  {
+   "nombre": "Carlos Ríos Puerta",
+   "grupo": "Persona (hoy director del Dapre)",
+   "marcas": [],
+   "vinculos": [
+    {
+     "tipo": "aporte",
+     "directo": true,
+     "detalle": "Gerente de campaña. Reportó préstamo de $767 millones en primera vuelta.",
+     "fuentes": [
+      {
+       "t": "La Silla Vacía: préstamo del gerente",
+       "u": "https://www.lasillavacia.com/silla-nacional/el-gerente-de-campana-endeudado-que-presto-767-millones-a-de-la-espriella/"
+      },
+      {
+       "t": "La Silla Vacía: gerente y cuñada prestaron",
+       "u": "https://www.lasillavacia.com/en-vivo/abelardo-tambien-financio-su-campana-con-plata-de-su-gerente-y-su-cunada/"
+      }
+     ]
+    }
+   ],
+   "duenos": []
+  },
+  {
+   "nombre": "Ana María Ríos Puerta",
+   "grupo": "Persona (tesorera de campaña)",
+   "marcas": [],
+   "vinculos": [
+    {
+     "tipo": "aporte",
+     "directo": true,
+     "detalle": "Reportó préstamo de $897 millones a la campaña.",
+     "fuentes": [
+      {
+       "t": "La Silla Vacía: préstamo del gerente",
+       "u": "https://www.lasillavacia.com/silla-nacional/el-gerente-de-campana-endeudado-que-presto-767-millones-a-de-la-espriella/"
+      }
+     ]
+    }
+   ],
+   "duenos": []
+  },
+  {
+   "nombre": "Liliana Pineda",
+   "grupo": "Persona (cuñada del presidente)",
+   "marcas": [],
+   "vinculos": [
+    {
+     "tipo": "aporte",
+     "directo": true,
+     "detalle": "Reportó préstamo de cerca de $394 millones.",
+     "fuentes": [
+      {
+       "t": "La Silla Vacía: gerente y cuñada prestaron",
+       "u": "https://www.lasillavacia.com/en-vivo/abelardo-tambien-financio-su-campana-con-plata-de-su-gerente-y-su-cunada/"
+      }
+     ]
+    }
+   ],
+   "duenos": []
+  },
+  {
+   "nombre": "Industrial Party SAS",
+   "grupo": "Proveedor de campaña",
+   "marcas": [],
+   "vinculos": [
+    {
+     "tipo": "contrato",
+     "directo": true,
+     "detalle": "Recibió pagos de la campaña por propaganda ($6.487 millones en segunda vuelta). Cobró: no financió.",
+     "fuentes": [
+      {
+       "t": "Transparencia por Colombia: cuarto informe (18 jun 2026)",
+       "u": "https://transparenciacolombia.org.co/wp-content/uploads/2026/06/CUARTO-INFORME-DE-FINANCIACION-DE-LAS-CAMPANAS-A-LA-PRESIDENCIALES-2026-1-1.pdf"
+      },
+      {
+       "t": "El Espectador: cuentas de primera vuelta",
+       "u": "https://www.elespectador.com/investigacion/abelardo-de-la-espriella-e-ivan-cepeda-estas-son-las-cuentas-de-sus-campanas-en-primera-vuelta/"
+      }
+     ]
+    }
+   ],
+   "duenos": []
+  },
+  {
+   "nombre": "Huella Electoral SAS",
+   "grupo": "Proveedor de campaña",
+   "marcas": [],
+   "vinculos": [
+    {
+     "tipo": "contrato",
+     "directo": true,
+     "detalle": "Recibió $357 millones por administración. Cobró: no financió.",
+     "fuentes": [
+      {
+       "t": "Transparencia por Colombia: cuarto informe (18 jun 2026)",
+       "u": "https://transparenciacolombia.org.co/wp-content/uploads/2026/06/CUARTO-INFORME-DE-FINANCIACION-DE-LAS-CAMPANAS-A-LA-PRESIDENCIALES-2026-1-1.pdf"
+      }
+     ]
+    }
+   ],
+   "duenos": []
+  }
+ ]
+}
